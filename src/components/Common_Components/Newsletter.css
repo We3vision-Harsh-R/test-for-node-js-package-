@@ -1,0 +1,203 @@
+/* Newsletter.css */
+
+.newsletter-section {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 7rem 0rem 5rem 0rem;
+    position: relative;
+    text-align: center;
+}
+
+.newsletter-title {
+    font-size: 5rem;
+    font-weight: 700;
+    color: var(--text-color);
+    margin: 0 0 1.5rem 0;
+    letter-spacing: -1px;
+}
+
+.newsletter-subtitle {
+    font-size: 1.8rem;
+    color: var(--Hero-small-text-color);
+    margin: 0 0 4rem 0;
+}
+
+.newsletter-input {
+    display: flex;
+    gap: 2rem;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+}
+
+.newsletter-input input {
+    width: 40rem;
+    max-width: 100%;
+    padding: 1.6rem 2.5rem;
+    background: rgba(17, 17, 17, 0.6);
+    border: 1px solid rgba(236, 72, 153, 0.25);
+    border-radius: 3rem;
+    color: var(--text-color);
+    font-size: 1.6rem;
+    outline: none;
+    font-family: inherit;
+    transition: 0.3s ease;
+}
+
+.newsletter-input input:hover {
+    border-color: 1px rgba(236, 72, 153, 0.6);
+}
+
+.newsletter-input input:focus {
+    border-color: rgba(236, 72, 153, 0.6);
+}
+
+.newsletter-input input::placeholder {
+    color: #6b7280;
+}
+
+.newsletter-input button {
+    padding: 1.6rem 4rem;
+    background: var(--pink-button-bg-color);
+    border-radius: 3rem;
+    border: none;
+    color: var(--pink-button-text-color);
+    font-weight: 700;
+    font-size: 1.5rem;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    cursor: pointer;
+    box-shadow: 0 0 30px rgba(232, 54, 134, 0.5);
+    transition: 0.3s ease;
+    font-family: inherit;
+}
+
+.newsletter-input button:hover {
+    box-shadow: 0 0 45px rgba(232, 54, 134, 0.7);
+    transform: translateY(-2px);
+}
+
+/* Toast styling */
+.newsletter-toast {
+    position: fixed;
+    top: 10rem;
+    right: 2rem;
+    padding: 1.5rem 2.5rem;
+    border-radius: 0.8rem;
+    color: white;
+    font-weight: 600;
+    font-size: 1.6rem;
+    z-index: 9999;
+    transition: opacity 0.3s ease-in-out, transform 0.3s ease-in-out;
+    opacity: 0;
+    pointer-events: none;
+    transform: translateY(-1rem);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.newsletter-toast.show {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.newsletter-toast.error {
+    background-color: #f43f5e;
+}
+
+.newsletter-toast.success {
+    background-color: #10b981;
+}
+
+/* Input vibrate on error */
+@keyframes error-vibrate {
+    0%, 100% { transform: translateX(0); }
+    20% { transform: translateX(-5px); }
+    40% { transform: translateX(5px); }
+    60% { transform: translateX(-5px); }
+    80% { transform: translateX(5px); }
+}
+
+.error-vibrate {
+    animation: error-vibrate 0.4s ease-in-out;
+    border-color: rgba(244, 63, 94, 0.8) !important;
+}
+
+/* responsive newletter  */
+/* laptop screen */
+@media (max-width: 1024px) {
+    .newsletter-title {
+        font-size: 4rem;
+    }
+
+    .newsletter-subtitle {
+        font-size: 1.5rem;
+        padding: 0 1.5rem;
+    }
+
+    .newsletter-input {
+        flex-direction: row;
+        gap: 1.5rem;
+        padding: 0 1.5rem;
+        width: 50%;
+    }
+
+    .newsletter-input input {
+        font-size: 1.2rem;
+    }
+
+}
+
+/* tablet screen */
+@media (max-width: 768px) {
+    .newsletter-title {
+        font-size: 3.5rem;
+    }
+
+    .newsletter-subtitle {
+        font-size: 1.2rem;
+        padding: 0 rem;
+    }
+
+    .newsletter-input {
+        flex-direction: column;
+        gap: 1.5rem;
+        padding: 0 1.5rem;
+    }
+
+    .newsletter-input input {
+        width: 100%;
+    }
+
+    .newsletter-input button {
+        width: 100%;
+    }
+}
+
+@media (max-width: 480px) {
+    .newsletter-title {
+        font-size: 3rem;
+    }
+
+    .newsletter-subtitle {
+        font-size: 1.2rem;
+        padding: 0 rem;
+    }
+
+    .newsletter-input {
+        flex-direction: column;
+        gap: 1.5rem;
+        padding: 0 1.5rem;
+        width: 100%;
+    }
+
+    .newsletter-input input {
+        width: 100%;
+    }
+
+    .newsletter-input button {
+        width: 100%;
+    }
+
+}

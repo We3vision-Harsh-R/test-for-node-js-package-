@@ -1,0 +1,302 @@
+@import url('/src/styles/roots.css'); 
+
+/* ===== Platform Cards Grid ===== */
+
+.platform-cards-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 3rem;
+    width: 100%;
+    max-width: 140rem;
+    padding: 5rem 2rem;
+    margin: 0 auto;
+    box-sizing: border-box;
+}
+
+/* ===== Individual Card ===== */
+.platform-card {
+    position: relative;
+    background: var(--Box-bg-color);
+    border: 1px solid var(--Box-border-color);
+    border-radius: var(--box-curvs);
+    padding: 2.8rem;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    overflow: hidden;
+    transition: 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+    cursor: pointer;
+    animation: 0.8s ease-out 0.3s 1 normal backwards running fadeInUp;
+    /* min-height: 50rem; */
+    min-height: 30rem;
+}
+
+/* .platform-card:hover {
+    
+    background: #220015;
+    box-shadow: 0 16px 48px rgba(0, 0, 0, 0.7), 0 0 30px rgba(236, 72, 153, 0.18);
+    border-color: rgba(236, 72, 153, 0.75);
+} */
+
+.platform-card:hover {
+    background: var(--Box-hover-bg-color);
+    border: 1px solid var(--Box-hover-border-color) !important;
+
+}
+
+/* ===== Icon Wrapper ===== */
+.platform-card-icon-wrap {
+    width: 7rem;
+    height: 7rem;
+    display: flex;
+    align-items: center;
+    /* justify-content: center;  */
+    margin-bottom: 2.4rem;
+    flex-shrink: 0;
+    transition: background 0.3s ease, border-color 0.3s ease;
+    overflow: visible;
+}
+
+.features-page-wrapper {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-bottom: 6rem;
+}
+
+.features-page-description { 
+    color: var(--Hero-small-text-color);
+    font-size: var(--Hero-Small-Text);
+    text-align: center;
+    max-width: 700px;
+    margin: 1rem auto 1rem auto;
+    line-height: 1.6; 
+}
+
+
+/* Icon card hover */
+.platform-card-icon-wrap svg,
+.platform-card-icon-wrap>* {
+    transition: transform 0.3s cubic-bezier(0.34, 1.56, 0.64, 1);
+    display: block;
+}
+
+/* ===== Card Title ===== */
+.platform-card-title {
+    color: var(--box-headding-text-color);
+    font-size: var(--box-headding-text);
+    font-weight: 700;
+    margin: 0 0 1rem 0;
+    line-height: 1.3;
+    letter-spacing: -0.01em;
+    transition: color 0.3s ease;
+}
+
+.platform-card:hover .platform-card-title {
+    color: #ec4899;
+}
+
+/* ===== Card Subtitle ===== */
+.platform-card-subtitle {
+    color: var(--Hero-small-text-color);
+    font-size: 1.4rem;
+    font-weight: 400;
+    margin: 0 0 2.4rem;
+    line-height: 1.5;
+}
+
+/* ===== Feature List ===== */
+.platform-card-list {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 1.1rem;
+    width: 100%;
+}
+
+.platform-card-list-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 1rem;
+    color: var(--Hero-small-text-color);
+    font-size: 1.4rem;
+    font-weight: 400;
+    line-height: 1.55;
+}
+
+/* ===== Pink Bullet ===== */
+.platform-card-bullet {
+    flex-shrink: 0;
+    width: 5px;
+    height: 5px;
+    border-radius: 50%;
+    background: #ec4899;
+    margin-top: 0.75rem;
+}
+
+/* ===== Responsive-Desktop ===== */
+
+@media (max-width: 1280px) {
+
+    .platform-card-title {
+        font-size: 1.5rem;
+    }
+
+    .platform-card-subtitle {
+        font-size: 1.1rem;
+    }
+
+    .platform-card-list-item {
+        font-size: 1.1rem;
+    }
+
+    .platform-card-icon-wrap {
+        width: 5rem;
+        height: 5rem;
+    }
+}
+/* laptop */
+@media (max-width: 1024px) {
+    .platform-cards-grid {
+        grid-template-columns: repeat(3, 1fr);
+        padding: 2rem 3rem 7rem;
+        gap: 2rem;
+    }
+
+    .platform-card {
+        padding: 2.5rem;
+        /* height: auto; */
+        /* min-height: 48rem; */
+    }
+
+    .platform-card-title {
+        font-size: 1.8rem;
+        line-height: 1.3;
+    }
+
+    .platform-card-subtitle {
+        font-size: 1.4rem;
+        margin-bottom: 2rem;
+    }
+
+    .platform-card-list-item {
+        font-size: 1.3rem;
+    }
+
+    .platform-card-icon-wrap {
+        width: 5rem;
+        height: 5rem;
+        margin-bottom: 2rem;
+    }
+}
+
+/* tablet */
+
+@media (max-width: 768px) {
+    .platform-cards-grid {
+        grid-template-columns: repeat(2, 1fr);
+        padding: 0rem 3rem 2rem 3rem;
+        gap: 2rem;
+    }
+}
+@media (max-width: 480px) {
+    .platform-cards-grid {
+        grid-template-columns: 1fr;
+        padding: 1rem 1.5rem 5rem 1.5rem;
+    }
+
+    .platform-card {
+        /* min-height: 50rem; */
+    }
+
+    
+    .platform-card-title {
+        font-size: 2rem;
+    }
+
+    .platform-card-subtitle {
+        font-size: 1.4rem;
+        margin-bottom: 2rem;
+    }
+
+    .platform-card-list-item {
+        font-size: 1.3rem;
+    }
+
+    .platform-card-icon-wrap {
+        width: 5rem;
+        height: 5rem;
+        margin-bottom: 2rem;
+    }
+
+    .platform-card-list {
+        display: flex;
+        flex-direction: column;
+        gap: 1.1rem;
+        width: 100%;
+    }
+
+    .platform-card-list-item {
+        display: flex;
+        align-items: flex-start;
+        gap: 1rem;
+        color: rgba(220, 220, 220, 0.85);
+        font-size: 1.4rem;
+        font-weight: 400;
+        line-height: 1.55;
+    }
+
+    .platform-card-bullet {
+        flex-shrink: 0;
+        width: 5px;
+        height: 5px;
+        border-radius: 50%;
+        background: #ec4899;
+        margin-top: 0.75rem;
+    }
+
+    .platform-card:hover {
+        /* transform: translateY(-5px); */
+        background: #220015;
+        box-shadow: 0 16px 48px rgba(0, 0, 0, 0.7), 0 0 30px rgba(236, 72, 153, 0.18);
+        border-color: rgba(236, 72, 153, 0.75);
+    }
+
+    
+}
+
+
+/* 1024 laptop */
+@media (max-width: 1024px) {
+    .features-page-description {
+        font-size: 1.8rem;  
+    }   
+}
+
+@media (max-width: 768px) {
+    .features-page-description {
+        font-size: 1.5rem; 
+        width: 50rem; 
+        padding-bottom: 1rem;
+        margin: 0 auto;
+    }  
+
+    .features-page-wrapper {
+        padding-top: 2rem;
+    }
+}
+
+/* 480 mobile */
+@media (max-width: 480px) {
+    .features-page-description {
+        font-size: 1.3rem; 
+        width: 80%; 
+    }  
+    
+    .features-page-wrapper {
+        padding:  2rem 0;
+    }
+}
+

@@ -1,0 +1,164 @@
+/* MobileBottomNav.css */
+
+.mobile-bottom-nav {
+    display: none;
+    /* Hidden by default on desktop */
+    position: fixed;
+    bottom: 2rem;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 2005;
+    width: auto;
+    max-width: 90vw;
+    transition: transform 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275), opacity 0.4s ease;
+}
+
+.mobile-bottom-nav.hidden {
+    transform: translate(-50%, 150%);
+    opacity: 0;
+    pointer-events: none;
+}
+
+.bottom-nav-container {
+    display: flex;
+    gap: 1.5rem;
+    align-items: center;
+}
+
+/* Home & Pricing Pill */
+.nav-main-pill-wrapper {
+    position: relative;
+    display: flex;
+    align-items: center;
+}
+
+.nav-main-pill {
+    background: #ffffff0d;
+    backdrop-filter: blur(15px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 5rem;
+    padding: 1.2rem 3.5rem;
+    display: flex;
+    gap: 4.5rem;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.6);
+}
+
+.nav-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-decoration: none;
+    color: #ffffff;
+    transition: all 0.3s ease;
+}
+
+.nav-item.active {
+    color: #ffffff;
+}
+
+.nav-icon {
+    margin-bottom: 0.4rem;
+    stroke-width: 2.5 !important;
+}
+
+.nav-label {
+    font-size: 0.85rem;
+    font-weight: 900;
+    letter-spacing: 0.05em;
+    font-family: 'Poppins', sans-serif;
+    text-transform: uppercase;
+}
+
+/* Join Waitlist btn */
+.nav-cta-pill {
+    position: relative;
+    background: var(--pink-button-bg-color);
+    color: var(--pink-button-text-color);
+    font-weight: 700;
+    font-size: 1.3rem;
+    padding: 1.30rem 4rem;
+    border-radius: 5rem;
+    text-decoration: none;
+    box-shadow: none;
+    white-space: nowrap;
+    border: none;
+    font-family: 'Poppins', sans-serif;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-left: 0.5rem;
+}
+
+/* Outer Ring Effect using ::before   */
+.nav-cta-pill::before {
+    content: '';
+    position: absolute;
+    top: -0.65rem;
+    left: -0.65rem;
+    right: -0.65rem;
+    bottom: -0.65rem;
+    border-radius: 5rem;
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    background: #ffffff0d;
+    z-index: -1;
+    pointer-events: none;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.6);
+}
+
+/* Only Show on Tablets & Mobile (max-width: 768px as requested) */
+@media (max-width: 768px) {
+    .mobile-bottom-nav {
+        display: block;
+    }
+
+    .nav-cta-pill::before {
+        content: '';
+        position: absolute;
+        top: -0.65rem;
+        left: -0.65rem;
+        right: -0.65rem;
+        bottom: -0.65rem;
+        border-radius: 5rem;
+        border: 1px solid rgba(255, 255, 255, 0.08);
+        backdrop-filter: blur(20px) saturate(180%);
+        background: #ffffff0d;
+        padding: 1rem;
+        z-index: -1;
+        pointer-events: none;
+        /* box-shadow: 0 10px 30px rgba(0, 0, 0, 0.6); */
+    }
+}
+
+@media (max-width: 480px) {
+    .nav-main-pill {
+        padding: 1.2rem 2.5rem;
+        gap: 3.5rem;
+    }
+
+    .nav-cta-pill {
+        padding: 1.30rem 3rem;
+    }
+
+    .nav-label {
+        font-size: 0.75rem;
+    }
+
+    .nav-cta-pill {
+        font-size: 1.1rem;
+    }
+
+    .nav-icon {
+        margin-bottom: 0.2rem;
+        width: 2rem;
+        height: 2rem;
+    }
+
+    .nav-item {
+        font-size: 0.75rem;
+    }
+
+    
+
+    
+
+}   

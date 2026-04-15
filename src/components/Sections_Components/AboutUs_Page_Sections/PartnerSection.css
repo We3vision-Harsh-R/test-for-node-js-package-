@@ -1,0 +1,170 @@
+@import url('/src/styles/roots.css');
+
+/* ===== Partner Cards ===== */
+
+.para-3 {
+    color: var(--Hero-small-text-color);
+    max-width: 1000px;
+    margin: 0 auto;
+    padding-bottom: 5rem;
+    /* padding: 0 2rem; */
+    text-align: center;
+    font-size: var(--Hero-small-text-size);
+    /* margin-top: 2rem; */
+}
+
+.partner-photos {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 3rem;
+    /* margin-top: 5rem; */
+    padding: 0 3rem;
+    flex-wrap: wrap;
+    width: 100%;
+}
+
+/* Individual card wrapper */
+.partner-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1.6rem;
+    flex: 1;
+    max-width: 35rem;
+}
+
+
+
+/* Photo container with overlay */
+.partner-img-wrap {
+    position: relative;
+    width: 100%;
+    height: 55rem;
+    border-radius: var(--box-curvs);
+    overflow: hidden;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.5);
+    aspect-ratio: 3 / 4;
+}
+
+.partner-img-wrap img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: top center;
+    display: block;
+    border: 1px solid #000;
+    border-radius: var(--box-curvs);
+    /* transition: transform 0.4s ease; */
+}
+
+
+.partner-overlay {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    padding: 3rem 2rem 2rem 2rem;
+    background: linear-gradient(to top, rgba(0, 0, 0, 0.85) 0%, transparent 100%);
+    display: flex;
+    flex-direction: column;
+    gap: 0.4rem;
+}
+
+.partner-name {
+    color: var(--text-color);
+    font-size: 2rem;
+    font-weight: 700;
+    margin: 0;
+    letter-spacing: -0.01em;
+}
+
+.partner-role {
+    color: rgba(255, 255, 255, 0.65);
+    font-size: 1.4rem;
+    font-weight: 400;
+    margin: 0;
+}
+
+/* Experience text below card */
+.partner-exp {
+    color: var(--Hero-small-text-color);
+    font-size: 1.6rem;
+    font-weight: 400;
+    text-align: center;
+    margin: 0;
+}
+
+.partner-exp strong {
+    color: var(--text-color);
+    font-weight: 600;
+}
+
+
+
+
+/* laptop */
+@media (max-width: 1024px) {
+
+    .para-3 {
+        font-size: 1.5rem;
+        padding: 0 5rem;
+    }
+
+    .partner-photos {
+        gap: 2rem;
+        padding: 0 2rem;
+        margin-top: 3rem;
+    }
+
+    .partner-card {
+        max-width: 30rem;
+    }
+
+    .partner-img-wrap {
+        height: 50rem;
+    }
+
+}
+
+@media (max-width: 768px) {
+
+
+    .para-3 {
+        font-size: 1.5rem;
+        max-width: 60rem;
+        margin-top: 0;
+        margin: 0 auto;
+        padding-bottom: 2rem;
+    }
+
+    .partner-photos {
+        gap: 2rem;
+        display: grid;
+        grid-template-rows: 1fr;
+        margin-top: 0rem;
+    }
+
+
+}
+
+/* mobile   */
+@media (max-width: 480px) {
+
+    .partner-photos {
+        gap: 3rem;
+        display: grid;
+        grid-template-rows: 1fr;
+        margin-top: 4rem;
+    }
+
+    .para-3 {
+        font-size: 1.3rem;
+        padding: 0 1rem;
+    }
+
+    .para-3 {
+        font-size: 1.3rem;
+        margin-top: 2px;
+    }
+}

@@ -1,0 +1,448 @@
+ @import url('/src/styles/roots.css'); 
+
+/* PricingPage.css */
+.pricing-page {
+    /* background-color: #000; */
+    min-height: 100vh;
+    padding: 2rem 2rem 5rem;
+    color: var(--text-color);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* home page per fixing mate pricing section */
+.pricing-cards-section-wrapper {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+    position: relative;
+    z-index: 10;
+}
+
+.pricing-title {
+    color: var(--section-heading-text-color);
+    font-size: var(--section-heading-text);
+    font-weight: 700;
+    letter-spacing: var(--section-top-heading-letter-spacing);
+    text-transform: uppercase;
+    text-align: center;
+    margin-top: 5rem !important;
+    margin: 0rem 2rem;
+}
+
+.scalable-wrapper {
+    margin: 0;
+}
+
+.pricing-subtitle {
+    text-align: center;
+    color: var(--Hero-small-text-color);
+    font-size: 2rem;
+    margin: 0 auto;
+    padding-bottom: 5rem;
+}
+
+.pricing-container {
+    width: 100%;
+    max-width: 1200px;
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+    padding: 2rem;
+}
+
+.pricing-cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2rem;
+    width: 100%;
+}
+
+.pricing-card {
+    background: #111111e6;
+    border: 2px solid #ec48994d;
+    border-radius: var(--box-curvs);
+    flex-direction: column;
+    min-height: 420px;
+    padding: 2.5rem;
+    display: flex;
+    position: relative;
+    box-shadow: 0 0 40px #ec489926, 0 0 80px #ec489914;
+    transition: all .3s cubic-bezier(.4, 0, .2, 1)
+}
+
+.pricing-card:hover {
+    border-color: #ec489a60;
+    box-shadow: 0 0 30px rgba(236, 72, 153, 0.15);
+    transform: translateY(-5px);
+}
+
+.pricing-header {
+    text-align: left;
+    margin-bottom: 1.5rem;
+}
+
+.plan-name {
+    color: var(--box-headding-text-color);
+    font-size: var(--box-headding-text);
+    font-weight: 600;
+    margin: 0 0 0.5rem 0;
+}
+
+.plan-subtitle {
+    font-size: 1.5rem;
+    color: var(--Hero-small-text-color);
+    margin: 0 0 1rem 0;
+}
+
+.plan-price {
+    display: flex;
+    align-items: baseline;
+    gap: 0.25rem;
+    /* margin-bottom: 0.5rem; */
+}
+
+.price-amount {
+    font-size: 3rem;
+    font-weight: 700;
+    color: var(--text-color);
+}
+
+.price-period {
+    font-size: 1.3rem;
+    font-family: 'Poppins', sans-serif;
+    color: var(--Hero-small-text-color);
+}
+
+.plan-desc {
+    font-size: 1.3rem;
+    color: var(--Hero-small-text-color);
+    margin: 0;
+    line-height: 1.5;
+}
+
+
+
+.pricing-features {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    flex-grow: 1;
+    margin-top: 0.5rem;
+    margin-bottom: 2rem;
+    background: #ec48990d;
+    border: 1px solid #ec48994d;
+    border-radius: 2.5rem;
+    flex: 1;
+    padding: 1.5rem;
+}
+
+.feature-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 0.75rem;
+    font-size: 1.3rem;
+    color: var(--text-color);
+    line-height: 1.2;
+}
+
+.check-icon {
+    color: #ec4899;
+    flex-shrink: 0;
+    margin-top: 0.1rem;
+}
+
+.pricing-footer {
+    margin-top: auto;
+}
+
+.plan-button {
+    width: 100%;
+    padding: 1.5rem 4rem;
+    border-radius: 1rem;
+    font-size: 1.5rem;
+    font-weight: 600;
+    cursor: pointer;
+    text-align: center;
+    transition: all 0.3s ease;
+    border: none;
+    font-family: 'Poppins', sans-serif;
+}
+
+.btn-primary {
+    background: var(--pink-button-bg-color);
+    color: var(--pink-button-text-color);
+}
+
+.btn-primary:hover {
+    box-shadow: 0 4px 15px rgba(236, 72, 153, 0.3);
+    transform: translateY(-5px);
+}
+
+/* Custom Card (Wide) */
+.custom-card {
+    margin: 0;
+}
+
+.custom-header {
+    text-align: center;
+    margin-bottom: 2rem;
+}
+
+.custom-header .plan-name {
+    font-size: var(--box-headding-text);
+    margin-bottom: 0.5rem;
+}
+
+.custom-header .plan-subtitle {
+    margin-bottom: 1rem;
+}
+
+.custom-price {
+    color: var(--box-headding-text-color);
+    font-size: var(--box-headding-text);
+    font-weight: 700;
+    margin: 0 0 0.5rem 0;
+}
+
+.custom-header .plan-desc {
+    font-size: 1.7rem;
+}
+
+.custom-features-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2rem;
+    margin-bottom: 2.5rem;
+    background: #ec48990d;
+    border: 1px solid #ec48994d;
+    border-radius: 2.5rem;
+    padding: 2rem;
+}
+
+.custom-features-col {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.custom-footer {
+    display: flex;
+    justify-content: center;
+}
+
+.custom-btn {
+    max-width: 100%;
+}
+
+
+
+
+/* Responsive */
+@media (max-width: 1024px) {
+    .pricing-container {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 2rem;
+    }
+    
+
+    .pricing-cards {
+        display: contents;
+    }
+
+    .pricing-card {
+        padding: 2rem;
+    }
+
+    .plan-name {
+        font-size: 1.5rem;
+    }
+
+    .plan-subtitle {
+        font-size: 1.2rem;
+    }
+
+    .plan-price {
+        font-size: 2rem;
+    }
+
+    .plan-desc {
+        font-size: 1.2rem;
+    }
+
+    .plan-button {
+        font-size: 1.2rem;
+    }
+
+    .custom-header .plan-name {
+        font-size: 1.5rem;
+    }
+
+    .custom-header .plan-subtitle {
+        font-size: 1.2rem;
+    }
+
+    .custom-price {
+        font-size: 2rem;
+    }
+
+    .custom-header .plan-desc {
+        font-size: 1.2rem;
+    }
+
+    .custom-btn {
+        max-width: 100%;
+    }
+
+    .custom-features-grid {
+        grid-template-columns: repeat(1, 1fr);
+        height: 100%;
+    }
+
+
+
+}
+
+@media (max-width: 768px) {
+    .pricing-title {
+        font-size: 2rem;
+        margin-bottom: -8px;
+        margin-top: 3rem !important;
+    }
+
+    .pricing-page {
+        padding: 2rem 1rem 2rem;
+    }
+
+    .pricing-container {
+        display: grid;
+        grid-template-columns: repeat(1, 1fr);
+        padding: 1rem 1rem 2rem 1rem;
+        gap: 2rem;
+        width: 100%;
+        max-width: 50rem;
+        margin: 0 auto;
+    }
+
+    .pricing-cards {
+        display: contents;
+    }
+
+    .pricing-card {
+        padding: 2rem 1.5rem;
+        height: auto;
+        min-height: auto;
+    }
+
+    .custom-card {
+        grid-column: 1 / -1;
+    }
+
+    .custom-features-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .plan-name {
+        font-size: 1.6rem;
+    }
+
+    .price-amount {
+        font-size: 2.5rem;
+    }
+
+    .plan-button {
+        font-size: 1.2rem;
+        padding: 1.2rem 2rem;
+    }
+
+
+    .custom-btn {
+        max-width: 100%;
+    }
+
+    .pricing-subtitle {
+        font-size: 1.5rem; 
+        max-width: 500px;
+        margin: 0 auto;
+        line-height: 1.5;
+        text-align: center; 
+        padding-bottom: 2rem;
+    }
+}
+
+/* mobile */
+
+@media (max-width: 480px) {
+
+    .pricing-page {
+        background-color: #000;
+        min-height: 100vh;
+        padding: 2rem 0rem 5rem;
+        color: #fff;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .pricing-title {
+        font-size: 1.5rem;
+        margin: 0;
+        padding: 0;
+    }
+
+    .pricing-container {
+        display: grid;
+        grid-template-columns: repeat(1, 1fr);
+        padding: 1rem 1rem 6rem 1rem;
+        gap: 1.5rem;
+        width: 100%;
+        max-width: 51rem;
+        margin: 0 auto;
+    }
+
+    .pricing-cards {
+        display: contents;
+    }
+
+    .pricing-card {
+        padding: 2rem 1.5rem;
+        width: 100%;
+        height: auto;
+        min-height: auto;
+    }
+
+    .custom-card {
+        grid-column: 1 / -1;
+    }
+
+    .custom-features-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .plan-name {
+        font-size: 1.6rem;
+    }
+
+    .price-amount {
+        font-size: 2.5rem;
+    }
+
+    .plan-button {
+        font-size: 1.2rem;
+        padding: 1.2rem 2rem;
+    }
+
+
+    .custom-btn {
+        max-width: 100%;
+    }
+
+    .pricing-subtitle {
+        font-size: 1.3rem;
+    }
+
+
+}

@@ -1,0 +1,75 @@
+/* popins font family */
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Inter:wght@300;400;500;600;700&family=Poppins:wght@300;400;500;600;700;800;900&display=swap');
+
+
+/* comman css */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+
+}
+
+html {
+  scroll-behavior: smooth;
+  font-size: 62.5%;
+  width: 100%;
+  /* 1rem = 10px */
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background: #000;
+  color: #fff;
+  font-size: 2rem;
+}
+
+.app-container {
+  /* min-height: 100vh; */
+  overflow-x: hidden;
+  overflow-y: hidden;
+}
+
+/* =============   Padding to compensate for the fixed navbar ====================== */
+
+.page-content {
+  padding-top: 10rem;
+}
+
+@media (max-width: 1024px) {
+  .page-content {
+    padding-top: 9rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .page-content {
+    padding-top: 7rem;
+  }
+}
+
+/* ===================================================================== */
+
+/* ==================  side scrollbar ===================== */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #000;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #ec4899;
+  border-radius: 3rem;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #ec4899;
+  cursor: pointer;
+}
+
+/* ============================================================ */
+
+ 
+

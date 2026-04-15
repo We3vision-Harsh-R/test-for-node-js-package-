@@ -1,0 +1,28 @@
+/* =========== CENTRALIZED SECTION - RESPONSIVE ============= */
+
+@media (max-width: 1024px) {
+  .centralized-text {
+    font-size: clamp(3rem, 9vw, 10rem);
+  }
+  .centralized-text-small {
+    font-size: clamp(1.4rem, 3.5vw, 3.5rem);
+  }
+}
+
+@media (max-width: 768px) {
+  .centralized-text {
+    font-size: clamp(2.5rem, 9vw, 8rem) !important;
+  }
+  .centralized-text-small {
+    font-size: clamp(1.2rem, 3.2vw, 3.2rem) !important;
+  }
+}
+
+@media (max-width: 480px) {
+  .centralized-text {
+    font-size: clamp(2rem, 11vw, 5rem) !important;
+  }
+  .centralized-text-small {
+    font-size: clamp(1rem, 3.8vw, 3rem) !important;
+  }
+}

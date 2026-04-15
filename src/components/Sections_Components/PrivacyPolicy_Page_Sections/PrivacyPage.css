@@ -1,0 +1,122 @@
+@import url('/src/styles/roots.css'); 
+
+/* PrivacyPage.css */
+.privacy-page-wrapper {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-bottom: 8rem;
+    height: auto;
+    background-color: #000;
+}
+
+.privacy-card-container {
+    width: 100%;
+    max-width: 1300px;
+    padding: 0 3rem;
+    margin-top: 3rem;
+}
+
+.privacy-card {
+    background: #ec48991a;
+    border: 1px solid rgba(236, 72, 153, 0.4);
+    border-radius: var(--box-curvs);
+    padding: 5rem 6rem;
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.6), inset 0 0 20px rgba(236, 72, 153, 0.05);
+    text-align: left;
+    margin: 0 auto;
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px); 
+    transition: all .5s cubic-bezier(.4, 0, .2, 1);
+    cursor: default;
+    position: relative;
+}
+
+
+.privacy-card:hover {
+    cursor: pointer; 
+    box-shadow: 0 0 40px #ec489926;
+    border-color: #ec489aa5;
+}
+
+.privacy-card p {
+    font-size: 1.6rem;
+    line-height: 2;
+    margin-bottom: 3rem;
+    color: var(--Hero-small-text-color);
+    letter-spacing: 0.02em;
+    font-weight: 300;
+}
+
+.privacy-card p:last-child {
+    margin-bottom: 0;
+}
+
+.privacy-card strong {
+    color: var(--text-color);
+    font-weight: 600;
+}
+
+.light-bold-privacy {
+    color: var(--text-color);
+    font-weight: 500;
+}
+
+/* Wrapper for the content to manage its z-index */
+.card-content {
+    position: relative;
+    z-index: 1;
+}
+
+/* Initially hide and move down paragraphs */
+.card-content p {
+    opacity: 0;
+    transform: translateY(40px);
+    transition: all 1s ease 0s; /* Reset when not hovering */
+}
+
+/* Text animates up on hover staggered */
+.privacy-card:hover .card-content p {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.privacy-card:hover .card-content p:nth-child(1) { transition: all 0.8s cubic-bezier(0.4, 0, 0.2, 1) 0.2s; }
+.privacy-card:hover .card-content p:nth-child(2) { transition: all 0.8s cubic-bezier(0.4, 0, 0.2, 1) 0.3s; }
+.privacy-card:hover .card-content p:nth-child(3) { transition: all 0.8s cubic-bezier(0.4, 0, 0.2, 1) 0.4s; }
+.privacy-card:hover .card-content p:nth-child(4) { transition: all 0.8s cubic-bezier(0.4, 0, 0.2, 1) 0.5s; }
+.privacy-card:hover .card-content p:nth-child(5) { transition: all 0.8s cubic-bezier(0.4, 0, 0.2, 1) 0.6s; }
+.privacy-card:hover .card-content p:nth-child(6) { transition: all 0.8s cubic-bezier(0.4, 0, 0.2, 1) 0.7s; }
+.privacy-card:hover .card-content p:nth-child(7) { transition: all 0.8s cubic-bezier(0.4, 0, 0.2, 1) 0.8s; }
+.privacy-card:hover .card-content p:nth-child(8) { transition: all 0.8s cubic-bezier(0.4, 0, 0.2, 1) 0.9s; }
+.privacy-card:hover .card-content p:nth-child(9) { transition: all 0.8s cubic-bezier(0.4, 0, 0.2, 1) 1.0s; }
+.privacy-card:hover .card-content p:nth-child(10) { transition: all 0.8s cubic-bezier(0.4, 0, 0.2, 1) 1.1s; }
+.privacy-card:hover .card-content p:nth-child(11) { transition: all 0.8s cubic-bezier(0.4, 0, 0.2, 1) 1.2s; }
+.privacy-card:hover .card-content p:nth-child(12) { transition: all 0.8s cubic-bezier(0.4, 0, 0.2, 1) 1.3s; }
+
+
+@media (max-width: 768px) {
+    .privacy-card {
+        padding: 3rem;
+    }
+
+    .privacy-card p {
+        font-size: 1.4rem;
+        line-height: 1.8;
+    }
+    .privacy-card-container {
+        /* padding: 0 1.5rem; */
+        margin-top: 1rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .privacy-card {
+        padding: 2.5rem;
+    }
+    .privacy-page-wrapper {
+        padding-top: 1rem;
+    }
+
+     
+}

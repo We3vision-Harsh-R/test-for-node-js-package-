@@ -1,0 +1,11 @@
+/* aa file ma aakha about us page ne CSS devi hoi tyare use karvu */
+.about-us-page-main{
+    /* padding:  1rem 0rem; */
+}
+ 
+@media (max-width: 480px) {
+    .about-us-page-main{
+    /* padding:  1rem 0rem; */
+    /* margin-top: 1rem; */
+}
+}

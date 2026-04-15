@@ -1,0 +1,37 @@
+:root {
+    --primary-color: #FF0096;
+    --secondary-color: #000;
+    --accent-color: #FF0097;
+
+
+    --text-color: #fff;
+    --bg-color: #000; 
+    --font-family-poppins: 'Poppins', sans-serif;
+    --Hero-Big-Text: 6rem;
+    --Hero-small-text-color:#a0a0b0;
+    --Hero-Small-Text: 2rem; 
+
+    /* box colors */
+    --Box-bg-color: #ec48991a;
+    --Box-border-color: #ec48994d;
+    --Box-hover-bg-color: #320b20;
+    --Box-hover-border-color: #8f295d;
+
+    /* box headding text */
+    --box-headding-text: 2rem;
+    --box-headding-text-color: #ffffff;
+
+    /* box curvs */
+    --box-curvs: 3rem;
+
+    /* sections top heading text */
+    --section-heading-text: 2.5rem;
+    --section-heading-text-color: #ec4899;
+    --section-top-heading-letter-spacing: 1.5px;
+
+    /* pink Button Bg */
+    --pink-button-bg-color: linear-gradient(90deg, #db2777 0%, #ec4899 100%);
+    --pink-button-text-color: #ffffff; 
+
+    
+}

@@ -1,0 +1,185 @@
+@import url('/src/styles/roots.css'); 
+
+.blog-content {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 0 2rem;
+    text-align: left;
+    margin-top: 3rem;
+}
+
+.blog-title {
+    font-size: 4rem;
+    font-weight: 700;
+    margin-bottom: 1.5rem;
+    letter-spacing: -0.02em;
+}
+
+.highlight-pink {
+    color: #ec4899;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.highlight-our-white{
+    color: var(--Hero-white-text-color);
+    font-weight: 400;
+}
+.blog-subtitle {
+    font-size: 2rem;
+    color: lightgray;
+    font-weight: 400;
+    line-height: 1.6;
+    margin-bottom: 3rem;
+    border-left: 2px solid #ec4899;
+    height: 100%;
+    padding-left: 1rem;
+}
+
+.blog-paragraph {
+    font-size: 1.8rem;
+    color: var(--Hero-small-text-color);
+    line-height: 1.8;
+    margin-bottom: 2rem;
+}
+
+.blog-highlight-question {
+    font-size: 1.8rem;
+    color: #ec4899;
+    font-weight: 600;
+    margin-bottom: 2rem;
+    letter-spacing: 0.01em;
+}
+
+.blog-first-card {
+    background: var(--Box-bg-color);
+    border: 1px solid var(--Box-border-color);
+    border-radius: var(--box-curvs);
+    padding: 2.5rem;
+    margin-top: 4rem;
+    text-align: left; 
+}
+
+.blog-first-card:hover {
+    border-color: var(--Box-hover-border-color);
+    background: var(--Box-hover-bg-color);
+}
+
+.blog-first-card p {
+    font-size: 1.7rem;
+    color: var(--Hero-small-text-color);
+    line-height: 1.7;
+    margin: 0;
+}
+
+
+@media (max-width: 1024px) {
+   .blog-content {
+        max-width: 800px;
+        margin: 0 auto;
+        padding: 0 2rem;
+        text-align: left;
+    }
+
+    .blog-title {
+        font-size: 3rem;
+    }
+
+    .blog-subtitle {
+        font-size: 1.8rem;
+        border-left: 2px solid #ec4899; 
+        height: 100%;
+        padding-left: 1rem;
+    }
+
+     .blog-paragraph {
+        font-size: 1.6rem;
+    }
+
+    .blog-highlight-question {
+        font-size: 1.6rem;
+    }
+
+    .blog-first-card {
+        padding: 2rem; 
+    }
+
+    .blog-first-card p {
+        font-size: 1.5rem;
+    }
+
+}
+
+@media (max-width: 768px) {
+    .blog-content {
+        max-width: 600px;
+        margin: 0 auto;
+        padding: 0 1rem;
+        text-align: left;
+    }
+
+    .blog-title {
+        font-size: 3rem;
+    }
+
+    .blog-subtitle {
+        font-size: 1.8rem;
+    }
+
+    .blog-paragraph {
+        font-size: 1.6rem;
+    }
+
+    .blog-highlight-question {
+        font-size: 1.6rem;
+    }
+
+    .blog-first-card {
+        padding: 2rem;
+        width: 100%;
+        margin: 0 auto;
+    }
+
+    .blog-first-card p {
+        font-size: 1.5rem;
+    }
+
+}    
+
+
+@media (max-width: 480px) {
+    .blog-content {
+        max-width: 100%;
+        width: 43rem;
+        /* margin: 0 auto; */
+        padding: 0 3rem;
+        text-align: left;
+    }
+
+    .blog-title {
+        font-size: 3rem;
+    }
+
+    .blog-subtitle {
+        font-size: 1.5rem;
+    }
+
+    .blog-paragraph {
+        font-size: 1.5rem;
+    }
+
+    .blog-highlight-question {
+        font-size: 1.5rem;
+    }
+
+    .blog-first-card {
+        padding: 2rem;
+        width: 100%;
+        margin: 0 auto;
+    }
+
+    .blog-first-card p {
+        font-size: 1.5rem;
+    }
+
+}

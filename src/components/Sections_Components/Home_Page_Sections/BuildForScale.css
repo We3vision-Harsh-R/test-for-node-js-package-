@@ -1,0 +1,201 @@
+@import url('/src/styles/roots.css');
+
+.bfs-section {
+    position: relative;
+    width: 100%;
+    padding: 5rem 2rem 10rem 2rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    overflow: hidden;
+    background: transparent;
+}
+
+/* ── Subtle radial glow behind entire section ── */
+.bfs-section::before {
+    content: '';
+    position: absolute;
+    top: 10%;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 80rem;
+    height: 50rem;
+    background: radial-gradient(ellipse at center, rgba(236, 72, 153, 0.07) 0%, transparent 70%);
+    pointer-events: none;
+    z-index: 0;
+}
+
+/* ── "BUILT FOR SCALE" Label ── */
+.bfs-label {
+    font-size: var(--section-heading-text);
+    color: var(--section-heading-text-color);
+    position: relative;
+    z-index: 2;
+    font-weight: 700;
+    letter-spacing: var(--section-top-heading-letter-spacing);
+    text-transform: uppercase;
+    margin: 0 0 0 0;
+}
+
+/* ── Description ── */
+.bfs-description {
+    position: relative;
+    z-index: 2;
+    font-size: var(--Hero-Small-Text);
+    color: var(--Hero-small-text-color);
+    max-width: 62rem;
+    text-align: center;
+    line-height: 1.7;
+    margin: 0 auto;
+    padding-bottom: 5rem;
+}
+
+/* cards setup */
+.bfs-cards-wrapper {
+    position: relative;
+    z-index: 2;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 2.4rem;
+    width: 100%;
+    max-width: 120rem;
+    margin: 0 auto;
+}
+
+/* ── Individual Card ── */
+.bfs-card {
+    position: relative;
+    background: var(--Box-bg-color);
+    border: 1px solid var(--Box-border-color);
+    border-radius: var(--box-curvs);
+    padding: 3rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    overflow: hidden;
+    cursor: pointer;
+    transition: all .4s ease-in-out
+}
+
+.bfs-card:hover {
+    background: var(--Box-hover-bg-color);
+    border: 1px solid var(--Box-hover-border-color) !important;
+}
+
+/* ── Icon box ── */
+.bfs-card-icon {
+    position: relative;
+    z-index: 1;
+    width: 5rem;
+    height: 5rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* ── Card Title ── */
+.bfs-card-title {
+    position: relative;
+    z-index: 1;
+    color: var(--box-headding-text-color);
+    font-size: var(--box-headding-text);
+    font-weight: 700;
+    margin: 0.5rem 0 0.5rem 0;
+    letter-spacing: -0.01em;
+    /* transition: color 0.3s ease; */
+}
+
+/* ── Card Description ── */
+.bfs-card-desc {
+    position: relative;
+    z-index: 1;
+    color: var(--Hero-small-text-color);
+    font-size: 1.4rem;
+    line-height: 1.65;
+    margin-bottom: 1rem;
+    font-weight: 300;
+}
+
+
+/* RESPONSIVE */
+
+/* small laptop */
+@media (max-width: 1024px) {
+    .bfs-cards-wrapper {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .bfs-card {
+        padding: 2rem;
+    }
+
+    .bfs-card-title {
+        font-size: 1.8rem;
+    }
+
+    .bfs-card-desc {
+        font-size: 1.4rem;
+    }
+}
+
+@media (max-width: 768px) {
+    .bfs-section {
+        padding: 1rem 2rem 0rem 2rem;
+    }
+
+    .bfs-cards-wrapper {
+        grid-template-columns: 1fr;
+        gap: 2rem;
+        padding: 0 1rem 7rem 1rem;
+        width: 70%;
+    }
+
+    .bfs-description {
+        font-size: 1.5rem;
+        width: 100%;
+        max-width: 500px;
+        margin: 0 auto;
+        line-height: 1.5;
+        text-align: center;
+        padding-bottom: 2rem;
+    }
+
+    .bfs-label {
+        font-size: 2rem;
+    }
+}
+
+/* mobile */
+
+@media (max-width: 480px) {
+    .bfs-label {
+        /* transform: translateY(2px); */
+        font-size: 1.5rem;
+        margin-bottom: 0;
+    }
+
+    .bfs-description {
+        font-size: 1.3rem;
+        width: 80%;
+        margin: 0 auto;
+        text-align: center;
+    }
+
+    .bfs-cards-wrapper {
+        grid-template-columns: 1fr;
+        gap: 2rem;
+        padding: 0 1rem 7rem 1rem;
+        width: 100%;
+        max-width: 47.5rem;
+    }
+
+    .bfs-section {
+        padding: 0rem 0rem 0rem 0rem;
+    }
+
+    .bfs-card-desc {
+        font-size: 1.5rem;
+    }
+
+}

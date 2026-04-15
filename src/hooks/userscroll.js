@@ -1,0 +1,1 @@
+// scroll effects ne handle karva mate logic aaya lakhavu like last section Je We3vision nu animation chhe te 

@@ -1,0 +1,421 @@
+@import url('/src/styles/roots.css'); 
+
+/* WE3VISION Section Styling */
+
+.we3vision-section {
+    margin-top: 12rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    /* max-width: 100px; */
+    padding: 0 2rem;
+    margin: 10rem 0rem
+}
+
+.we3vision-header {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 5rem;
+}
+
+.we3vision-full-logo {
+    height: 10rem;
+    width: auto;
+    object-fit: contain;
+}
+
+.cards-container {
+    display: flex;
+    flex-direction: row;
+    gap: 3rem;
+    width: 100%;
+    max-width: 100rem;
+    margin: 0 auto;
+}
+
+.we-card {
+    background: var(--Box-bg-color) !important;
+    border: 1px solid var(--Box-border-color) !important;
+    border-radius: var(--box-curvs);
+    padding: 3.9rem;
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    transition: all 0.3s ease !important;
+}
+
+.we-card:hover {
+    background-color: var(--Box-hover-bg-color) !important;
+    border: 1px solid var(--Box-hover-border-color) !important;
+}
+
+.we-card-header {
+    margin-bottom: 2rem;
+}
+
+.card-brand-img {
+    height: 5rem;
+    width: auto;
+    object-fit: contain;
+}
+
+.we-card-desc {
+    color: var(--Hero-small-text-color);
+    font-size: 2rem;
+    line-height: 2;
+    font-family: 'Poppins', sans-serif;
+    font-weight: 400;
+    margin: 0 auto;
+}
+
+
+
+/* last card */
+
+.last-card {
+    max-width: 113rem;
+    width: 100%;
+    margin: 0 auto;
+    /* position: relative; */
+    /* z-index: 2; */
+
+}
+
+.lastCard-box {
+    background: var(--Box-bg-color);
+    border: 1px solid var(--Box-border-color);
+    border-radius: var(--box-curvs);
+    backdrop-filter: blur(12px) !important;
+    box-shadow: none !important;
+    transition: all 0.3s ease !important;
+    text-align: center;
+    padding: 4rem;
+    margin: 6rem;
+}
+
+.lastCard-text {
+    color: var(--Hero-small-text-color);
+    font-size: 2rem;
+    font-weight: 400;
+    /* margin-top: 1rem; */
+    font-family: 'poppins', sans-serif;
+    /* padding: 2rem; */
+}
+
+.lastCard-box:hover {
+    background-color: var(--Box-hover-bg-color);
+    border: 1px solid var(--Box-hover-border-color) !important;
+}
+
+.lastCard-Boldtext {
+    color: #ec4899;
+    font-weight: 600;
+}
+
+
+/* government section */
+
+.gov-logo-section {
+    background-color: #fff;
+    padding: 2rem 4rem;
+    position: relative;
+    width: 100vw;
+    overflow: hidden;
+    margin-top: 6rem;
+}
+
+.gov-logo-box {
+    justify-content: center;
+    align-items: center;
+    padding: 3rem 2rem;
+    width: 100%;
+    overflow: hidden;
+}
+
+.gov-title {
+    font-size: 4rem;
+    font-weight: 400;
+    font-family: 'poppins', sans-serif;
+    text-align: center;
+    color: #000;
+    margin-bottom: 6rem;
+    letter-spacing: 0.02em;
+    background-image: none;
+    background-position: initial;
+    background-size: initial;
+    background-repeat: initial;
+    background-attachment: initial;
+    background-origin: initial;
+    background-clip: unset;
+    background-color: initial;
+}
+
+.gov-heading {
+    color: #000;
+    font-weight: 700;
+    font-family: 'poppins', sans-serif;
+}
+
+.gov-logo-img {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 4rem;
+
+}
+
+.Gov1 {
+    height: 12rem;
+    width: auto;
+    object-fit: contain;
+}
+
+.Gov2 {
+    height: 12rem;
+    width: auto;
+    object-fit: contain;
+}
+
+
+
+@media (max-width: 1024px) {
+
+    .cards-container {
+        flex-direction: row;
+        max-width: 70rem;
+    }
+
+    .we-card {
+        padding: 4rem;
+    }
+
+    .we3vision-full-logo {
+        height: 10rem;
+    }
+
+    .we-card-desc {
+        font-size: 1.5rem;
+    }
+
+    .card-brand-img {
+        height: 4rem;
+    }
+
+    .lastCard-text {
+        font-size: 1.6rem;
+    }
+
+    .last-card {
+        max-width: 82rem;
+        width: 100%;
+        margin: 0 auto;
+        
+    }
+
+    .lastCard-box {
+        padding: 3rem;
+    }
+
+     
+}
+
+
+
+
+
+@media (max-width: 768px) {
+
+    .gov-logo-section {
+        padding: 2rem 1rem;
+        margin-top: 0rem;
+    }
+
+    .gov-logo-box {
+        padding: 2rem 1rem;
+    }
+
+    .we3vision-full-logo {
+        height: 7rem;
+    }
+
+    .gov-logo-img {
+        display: flex;
+        justify-content: start;
+        align-items: center;
+        flex-wrap: wrap;
+        gap: 4rem;
+        padding-left: 2rem;
+    }
+
+    .we3vision-section {
+        margin-top: 5rem;
+    }
+
+    .cards-container {
+        display: flex;
+        flex-direction: row;
+        gap: 3rem;
+        width: 100%;
+        max-width: 70rem;
+        margin: 0;
+    }
+
+     
+
+    .we-card {
+        padding: 3rem;
+    }
+
+    .we3vision-w-logo {
+        height: 4rem;
+    }
+
+    .we-card-header {
+        margin-bottom: 2rem;
+    }
+
+    .we-card-icon {
+        height: 2.5rem;
+    }
+
+    .we-card-logo-text {
+        font-size: 1.6rem;
+    }
+
+    .we-card-desc {
+        font-size: 1.5rem;
+    }
+
+     .last-card {
+        max-width: 70rem;
+        width: 100%;
+        margin: 0 auto;
+    }
+
+    .lastCard-box {
+        padding: 3rem;
+        margin: 5rem 0rem;
+        
+    }
+
+    
+    .gov-title {
+        font-size: 3.5rem;
+        width: 100%;
+    }
+
+    .Gov1,
+    .Gov2 {
+        height: auto;
+        max-height: 10rem;
+        position: relative;
+        /* right: 2rem;   */
+    }
+}
+
+
+
+
+/* mobile */
+@media (max-width: 480px) {
+
+
+    .we3vision-section {
+        padding: 0 1rem;
+    }
+
+    .cards-container {
+        flex-direction: column;
+        width: 100%;
+    }
+
+    .we3vision-full-logo {
+        height: 5.5rem;
+    }
+
+    .we-card-desc {
+        font-size: 1.5rem;
+    }
+
+    .card-brand-img {
+        height: 3.5rem;
+    }
+
+    .we-card {
+        padding: 2.5rem;
+    }
+
+    .lastCard-text {
+        font-size: 1.4rem;
+    }
+
+    .last-card {
+        max-width: 99rem;
+        width: 100%;
+        position: relative;
+        display: flex;
+        justify-self: center;
+        align-self: center;
+        height: 100%;
+    }
+
+    .lastCard-box {
+        width: 100%;
+        max-width: 1000px;
+        height: 100%;
+        margin: 5rem 0rem 1rem 0rem;
+    }
+
+    .gov-logo-section {
+        background-color: #fff;
+        padding: 3rem 1rem;
+        position: relative;
+        width: 100vw;
+        overflow: hidden;
+        margin-top: 2rem;
+    }
+
+    .gov-logo-box {
+    justify-content: center;
+    align-items: center;
+    padding: 1rem;
+    width: 100%;
+    overflow: hidden;
+}
+
+    .gov-title {
+        font-size: 2.5rem;
+        width: 100%;
+    }
+
+
+    .gov-logo-img {
+        display: grid;
+        grid-template-rows: repeat(1fr);
+        gap: 2rem;
+        display: flex;
+    }
+
+    .Gov1,
+    .Gov2 {
+        height: auto;
+        max-height: 7rem;
+        position: relative;
+        right: 2rem;  
+    }
+}
+
+/* Keyframes for text gradient animation */
+@keyframes brightFlow {
+    0% {
+        background-position: 200% center;
+    }
+
+    100% {
+        background-position: -200% center;
+    }
+}

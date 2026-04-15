@@ -1,0 +1,278 @@
+@import url('/src/styles/roots.css');
+
+.system-overview-section {
+    position: relative;
+    overflow: visible;
+    background: transparent;
+    padding-bottom: 6rem;
+}
+
+.system-overview-container {
+    position: relative;
+    z-index: 1;
+}
+
+.system-overview-header {
+    text-align: center;
+    /* margin-bottom: 5rem; */
+    position: relative;
+    z-index: 0;
+    margin-top: 15rem;
+}
+
+.system-overview-subtitle {
+    color: var(--section-heading-text-color);
+    font-weight: 700;
+    font-size: var(--section-heading-text);
+    letter-spacing: var(--section-top-heading-letter-spacing);
+    text-transform: uppercase;
+    display: block;
+    /* margin-bottom: -1rem; */
+}
+
+.system-overview-description {
+    font-size: var(--Hero-Small-Text);
+    color: var(--Hero-small-text-color);
+    max-width: 90rem;
+    margin: 0 auto;
+    line-height: 1.6;
+    text-align: center;
+    padding-bottom: 5rem;
+}
+
+.system-overview-box-grid {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 3rem;
+    padding: 0 2rem;
+    margin: 0 auto;
+    width: 100%;
+    max-width: 1400px;
+
+}
+
+.system-overview-box-card {
+    background: var(--Box-bg-color);
+    border: 1px solid var(--Box-border-color) !important;
+    border-radius: var(--box-curvs);
+    box-shadow: none;
+    padding: 3rem;
+    text-align: center;
+    /* transition: all 0.3s ease; */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 32rem;
+    width: 38rem;
+    transition: all .4s ease-in-out
+}
+
+.system-overview-box-card:hover {
+    background: var(--Box-hover-bg-color);
+    border: 1px solid var(--Box-hover-border-color) !important;
+
+}
+
+.system-overview-box-icon {
+    color: #ec4899;
+    /* display: flex; */
+    /* justify-content: center; */
+    /* margin: 2rem; */
+}
+
+.system-overview-box-icon svg{
+    width: 4rem;
+    height: 4rem;
+}
+/* .system-overview-box-icon svg{
+    transition: all .4s ease-in-out;
+}
+.system-overview-box-card:hover .system-overview-box-icon svg{
+    transform: translateY(-10px);
+} */
+
+
+.system-overview-box-title {
+    color: var(--box-headding-text-color);
+    font-size: var(--box-headding-text);
+    font-weight: 700;
+    margin-top: 1.25rem;
+    margin-bottom: 1.25rem;
+}
+
+.system-overview-box-desc {
+    color: var(--Hero-small-text-color);
+    font-size: 1.9rem;
+    line-height: 1.6;
+    max-width: 1300px;
+    width: 100%;
+    margin: 0 auto;
+}
+
+@media (max-width: 1280px) {
+    .system-overview-box-grid {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 2rem;
+        padding: 0 4rem;
+        margin: 0 auto;
+        width: 100%;
+        max-width: 1024px;
+    }
+
+    .system-overview-box-card {
+        width: 100%;
+        height: auto;
+        min-height: 28rem;
+        padding: 3rem 2rem;
+        background: #ec48991a;
+        border: 1px solid #ec48994d !important;
+        border-radius: 4rem;
+        text-align: center;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        transition: all .4s ease-in-out !important;
+    }
+
+    .system-overview-box-title {
+        font-size: 1.8rem;
+        margin-bottom: 1rem;
+    }
+
+    .system-overview-box-desc {
+        font-size: 1.4rem;
+        line-height: 1.5;
+    }
+}
+
+@media (max-width: 1024px) {
+    .system-overview-box-grid {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 2rem;
+        padding: 0 4rem;
+        margin: 0 auto;
+        width: 100%;
+        max-width: 1024px;
+    }
+
+    .system-overview-box-card {
+        width: 100%;
+        height: auto;
+        min-height: 28rem;
+        padding: 3rem 2rem;
+        background: #ec48991a;
+        border: 1px solid #ec48994d !important;
+        border-radius: 4rem;
+        text-align: center;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        transition: all .4s ease-in-out !important;
+    }
+
+    .system-overview-box-title {
+        font-size: 1.8rem;
+        margin-bottom: 1rem;
+    }
+
+    .system-overview-box-desc {
+        font-size: 1.4rem;
+        line-height: 1.5;
+    }
+}
+
+@media (max-width: 768px) {
+    .system-overview-header { 
+        margin-top: 5rem;
+    }
+
+    .system-overview-subtitle {
+        font-size: 2rem;
+    }
+
+    .system-overview-box-grid {
+        display: grid;
+        grid-template-columns: repeat(1, 1fr);
+        gap: 2rem;
+        padding: 0 1rem;
+        margin: 0 auto;
+        width: 80%;
+        max-width: 1024px;
+    }
+
+    .system-overview-box-card {
+        width: 100%;
+        height: auto;
+        min-height: auto;
+        padding: 3.5rem 2rem;
+        background: #ec48991a;
+        border: 1px solid #ec48994d !important;
+        border-radius: 4rem;
+        text-align: center;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        transition: all .4s ease-in-out !important;
+    }
+
+    .system-overview-box-title {
+        font-size: 1.8rem;
+        margin-bottom: 1rem;
+    }
+
+    .system-overview-box-desc {
+        font-size: 1.4rem;
+        line-height: 1.5;
+    }
+
+    .system-overview-description {
+        font-size: 1.5rem;
+        max-width: 500px;
+        margin: 0 auto;
+        line-height: 1.5;
+        text-align: center;
+        padding-bottom: 2rem;
+    }
+}
+
+/* system overview text -system overview page */
+
+@media (max-width: 480px) {
+    .system-overview-header { 
+        margin-top: 5rem;
+    }
+
+    .system-overview-box-desc {
+        font-size: 1.5rem;
+        line-height: 1.5;
+    }
+
+
+    .system-overview-subtitle {
+        font-size: 1.5rem;
+    }
+
+    .system-overview-description {
+        font-size: 1.3rem;
+        width: 80%;
+    }
+
+    .system-overview-box-grid {
+        display: grid;
+        grid-template-columns: repeat(1, 1fr);
+        gap: 2rem;
+        padding: 0 1rem;
+        margin: 0 auto;
+        width: 100%;
+        max-width: 47.5rem;
+    }
+
+}
